@@ -1,0 +1,56 @@
+{
+  "test": "real YAT-19 subset; baseline versus refactor",
+  "source_archive": "images 1440/images 0.zip",
+  "selection": "first three table-positive and first three table-negative pages in original test.xml",
+  "weights_sha256": "8807f003b352eea74be5af3997a847c0e9000b116d368ef7beb7ea2aefddf1aa",
+  "settings": {
+    "device": "cpu",
+    "imgsz": 416,
+    "confidence": 0.175,
+    "geometry": "lines"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "ultralytics": "8.4.222",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "pyyaml": "6.0.4"
+  },
+  "pages_compared": 6,
+  "prediction_differences": 0,
+  "jsonl_byte_identical": true,
+  "summary_csv_byte_identical": true,
+  "pages_with_detections": 4,
+  "table_detections": 5,
+  "read_errors": 0,
+  "pages": [
+    {
+      "page_id": "00005_4_12_0_2.2_177_5512852.jpg",
+      "detected_tables": 0
+    },
+    {
+      "page_id": "00005_4_12_0_2.5_634_5505524.jpg",
+      "detected_tables": 0
+    },
+    {
+      "page_id": "00007_4_12_0_2.5_571_5505836.jpg",
+      "detected_tables": 1
+    },
+    {
+      "page_id": "00011_4_12_0_2.5_645_5506189.jpg",
+      "detected_tables": 1
+    },
+    {
+      "page_id": "00044_11_692_0_-_95_100843990.jpg",
+      "detected_tables": 1
+    },
+    {
+      "page_id": "00050_4_6_0_9.6_3382_72338275.jpg",
+      "detected_tables": 2
+    }
+  ],
+  "limitations": "This is a six-page regression sample, not a validation of accuracy over 5000 pages."
+}
