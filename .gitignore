@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+data/
+runs/
+*.pt
+*.zip
+results/metadata.csv
+results/predictions.jsonl
+weights/
+.pytest_cache/
+*.pyc
